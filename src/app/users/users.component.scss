@@ -1,0 +1,148 @@
+.users-container {
+  background: #F9FAFB;
+  margin: 24px;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  width: auto;
+  max-width: none;
+}
+
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+
+  h2 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+  }
+    border-bottom: 1px solid #E5E7EB;
+
+}
+
+.btn-add-user {
+  background: #FEAF00;
+  color: #FFFFFF;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 200px;
+  height: 44px;
+  margin-bottom: 15px;
+  &:hover {
+    background: #E69D00;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(254, 175, 0, 0.3);
+  }
+
+}
+
+.users-table {
+  width: 100%;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 80px 1fr 1.5fr 1fr 0.8fr 1fr 100px;
+  gap: 20px;
+  padding: 16px 24px;
+  background: transparent;
+  border-radius: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #ACACAC;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 1.5fr 1fr 0.8fr 1fr 100px;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  align-items: center;
+  transition: all 0.3s ease;
+
+  &:hover {
+    border-color: #FEAF00;
+    box-shadow: 0 2px 12px rgba(254, 175, 0, 0.15);
+    transform: translateY(-2px);
+  }
+}
+
+.col-image {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #F3F4F6;
+  }
+}
+
+.col-name,
+.col-email,
+.col-phone,
+.col-roll,
+.col-date {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.col-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.btn-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  i {
+    font-size: 18px;
+  }
+
+  &.edit {
+    color: #FEAF00;
+
+    &:hover {
+      background: #FEF3C7;
+    }
+  }
+
+  &.delete {
+    color: #EF4444;
+
+    &:hover {
+      background: #FEE2E2;
+    }
+  }
+}

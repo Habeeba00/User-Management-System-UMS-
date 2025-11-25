@@ -1,0 +1,51 @@
+<div class="profile-container">
+
+  <div class="profile-header">
+    <h2>Profile</h2>
+  </div>
+
+  <div class="profile-card">
+    <div class="profile-image-wrapper">
+      <img [src]="userDetails.image" alt="Profile" class="profile-image">
+    </div>
+
+    <form>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">First Name</label>
+          <input type="text" class="form-control" [value]="userDetails.firstName" readonly>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Last Name</label>
+          <input type="text" class="form-control" [value]="userDetails.lastName" readonly>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" [value]="userDetails.email" readonly>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Age</label>
+          <input type="number" class="form-control" [value]="userDetails.age" readonly>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" [value]="userDetails.phone" readonly>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">birth Date</label>
+          <input type="text" class="form-control" [value]="userDetails.birthDate" readonly>
+        </div>
+      </div>
+
+    </form>
+  </div>
+</div>

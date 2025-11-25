@@ -1,0 +1,80 @@
+.navbar {
+  position: fixed;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E5E5E5;
+  top: 0;
+  left: 270px;
+  right: 0;
+  height: 60px;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 100%;
+  width: 100%;
+  gap: 20px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.icon-btn i {
+  font-size: 20px;
+  color: #C4C4C4;
+}
+
+.icon-btn:hover {
+  background: #F3F4F6;
+}
+
+.menu-btn i {
+  font-size: 24px;
+}
+
+.search-box {
+  position: relative;
+  // flex-grow: 1;
+  max-width: 212px;
+  margin-left: auto;
+  margin-right: 15px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 45px 10px 15px;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: #FEAF00;
+}
+
+.search-box input::placeholder {
+  color: #C4C4C4;
+}
+
+.search-box i {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #C4C4C4;
+  font-size: 16px;
+}
+
+
+

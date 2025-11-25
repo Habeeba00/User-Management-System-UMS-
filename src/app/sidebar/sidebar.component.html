@@ -1,0 +1,39 @@
+<aside class="sidebar">
+  <div class="sidebar-content">
+
+  <div class="logo">
+    <div class="line"></div>
+    <span>UMS</span>
+  </div>
+
+  <div class="profile">
+    <img [src]="userImage" alt="User">
+    <h3> {{userName}} </h3>
+    <p class="role"> Admin </p>
+  </div>
+
+  <nav>
+    <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" >
+      <i class="bi bi-house"></i>
+      <span>Home</span>
+    </a>
+    <a routerLink="/home/users" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+      <i class="bi bi-bookmark"></i>
+      <span>Users</span>
+    </a>
+    <a routerLink="/home/users/add" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+      <i class="bi bi-person-plus"></i>
+      <span>Add User</span>
+    </a>
+    <a [routerLink]="['/home/users/profile',userId]" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+      <i class="bi bi-person"></i>
+      <span>Profile</span>
+    </a>
+  </nav>
+  </div>
+
+  <div class="logout" routerLink="/sign-in">
+    <span>Logout</span>
+    <i class="bi bi-box-arrow-right"></i>
+  </div>
+</aside>

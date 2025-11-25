@@ -1,0 +1,42 @@
+<div class="users-container">
+  <div class="users-header">
+    <h2>Users List</h2>
+    <button class="btn-add-user" routerLink="/home/users/add" >
+      ADD NEW User
+    </button>
+  </div>
+
+
+  <div  class="users-table">
+    <div class="table-header">
+      <div class="col-image"></div>
+      <div class="col-name">Name</div>
+      <div class="col-email">Email</div>
+      <div class="col-phone">Phone</div>
+      <div class="col-roll">Roll</div>
+      <div class="col-date">Date of birth</div>
+      <div class="col-actions"></div>
+    </div>
+
+    <div class="table-row" *ngFor="let user of ListUsers">
+      <div class="col-image">
+        <img [src]="user.image" [alt]="user.username">
+      </div>
+      <div class="col-name">{{ user.username }}</div>
+      <div class="col-email">{{ user.email }}</div>
+      <div class="col-phone">{{ user.phone }}</div>
+      <div class="col-roll">{{ user.role }}</div>
+      <div class="col-date">{{ user.birthDate }}</div>
+      <div class="col-actions">
+        <button class="btn-icon edit" [routerLink]="['/home/users/edit', user.id]">
+          <i class="bi bi-pencil"></i>
+        </button>
+        <button (click)="deleteUser(user.id)" class="btn-icon delete">
+          <i class="bi bi-trash"></i>
+        </button>
+      </div>
+    </div>
+
+
+  </div>
+</div>
